@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(48, 48, 48);
+}
+
+.card {
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+.btn{
+    transition: transform 0.1s ease-in-out;
+}
+.btn:hover{
+    transform:translateY(-3px);
+}
