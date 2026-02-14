@@ -25,20 +25,3 @@ body {
 #resultbox {
     background-color: rgb(221, 220, 220);
 }
-
-#resultbox {
-    background-color: rgb(221, 220, 220);
-    border: 2px solid transparent;   /* default border */
-    border-radius: 8px;
-    transition: border 0.2s ease-in-out;
-}
-
-/* When correct */
-.correct {
-    border: 2px solid green;
-}
-
-/* When wrong */
-.wrong {
-    border: 2px solid red;
-}
